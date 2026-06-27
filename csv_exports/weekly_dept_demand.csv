@@ -1,0 +1,211 @@
+department,time_bucket,order_count
+alcohol,0,24589
+alcohol,1,21135
+alcohol,2,15958
+alcohol,3,12732
+alcohol,4,14433
+alcohol,5,14169
+alcohol,6,12723
+alcohol,7,13495
+alcohol,8,11672
+alcohol,9,12790
+babies,0,44660
+babies,1,43195
+babies,2,36145
+babies,3,30953
+babies,4,38441
+babies,5,42535
+babies,6,40284
+babies,7,46724
+babies,8,48353
+babies,9,52512
+bakery,0,149351
+bakery,1,140738
+bakery,2,112336
+bakery,3,92459
+bakery,4,112512
+bakery,5,114724
+bakery,6,106107
+bakery,7,117125
+bakery,8,113096
+bakery,9,118339
+beverages,0,334908
+beverages,1,317279
+beverages,2,258406
+beverages,3,212752
+beverages,4,259614
+beverages,5,266584
+beverages,6,245716
+beverages,7,267594
+beverages,8,256998
+beverages,9,270278
+breakfast,0,93401
+breakfast,1,86536
+breakfast,2,69044
+breakfast,3,56553
+breakfast,4,67852
+breakfast,5,69224
+breakfast,6,63296
+breakfast,7,69490
+breakfast,8,66616
+breakfast,9,67557
+bulk,0,3548
+bulk,1,3467
+bulk,2,2913
+bulk,3,2439
+bulk,4,3055
+bulk,5,3214
+bulk,6,3182
+bulk,7,3871
+bulk,8,4179
+bulk,9,4705
+canned goods,0,145552
+canned goods,1,134716
+canned goods,2,105695
+canned goods,3,85702
+canned goods,4,102944
+canned goods,5,103364
+canned goods,6,95577
+canned goods,7,104249
+canned goods,8,97370
+canned goods,9,92889
+dairy eggs,0,660413
+dairy eggs,1,621543
+dairy eggs,2,502735
+dairy eggs,3,418266
+dairy eggs,4,513002
+dairy eggs,5,530853
+dairy eggs,6,497956
+dairy eggs,7,555447
+dairy eggs,8,544264
+dairy eggs,9,569537
+deli,0,138586
+deli,1,129652
+deli,2,103589
+deli,3,84671
+deli,4,102074
+deli,5,103796
+deli,6,94221
+deli,7,102370
+deli,8,96170
+deli,9,96120
+dry goods pasta,0,120833
+dry goods pasta,1,112069
+dry goods pasta,2,87577
+dry goods pasta,3,70812
+dry goods pasta,4,84011
+dry goods pasta,5,84230
+dry goods pasta,6,75601
+dry goods pasta,7,81429
+dry goods pasta,8,75961
+dry goods pasta,9,74104
+frozen,0,314656
+frozen,1,292932
+frozen,2,230403
+frozen,3,186034
+frozen,4,221424
+frozen,5,220346
+frozen,6,196885
+frozen,7,208205
+frozen,8,187446
+frozen,9,178101
+household,0,103188
+household,1,96129
+household,2,75612
+household,3,61564
+household,4,72266
+household,5,72205
+household,6,64934
+household,7,68826
+household,8,62460
+household,9,61482
+international,0,37253
+international,1,34100
+international,2,26608
+international,3,21632
+international,4,25917
+international,5,25464
+international,6,23473
+international,7,25536
+international,8,23952
+international,9,25318
+meat seafood,0,94925
+meat seafood,1,90115
+meat seafood,2,71671
+meat seafood,3,58127
+meat seafood,4,69735
+meat seafood,5,70415
+meat seafood,6,63874
+meat seafood,7,68466
+meat seafood,8,63060
+meat seafood,9,58543
+missing,0,5055
+missing,1,6523
+missing,2,5365
+missing,3,4558
+missing,4,5936
+missing,5,6204
+missing,6,6277
+missing,7,8132
+missing,8,8991
+missing,9,12104
+other,0,4722
+other,1,4403
+other,2,3456
+other,3,2825
+other,4,3393
+other,5,3515
+other,6,3263
+other,7,3557
+other,8,3374
+other,9,3783
+pantry,0,254857
+pantry,1,235200
+pantry,2,185193
+pantry,3,149980
+pantry,4,179731
+pantry,5,179138
+pantry,6,163839
+pantry,7,179197
+pantry,8,170456
+pantry,9,177986
+personal care,0,61668
+personal care,1,57294
+personal care,2,44802
+personal care,3,36091
+personal care,4,43146
+personal care,5,43503
+personal care,6,39320
+personal care,7,41847
+personal care,8,39320
+personal care,9,40132
+pets,0,13115
+pets,1,12494
+pets,2,10240
+pets,3,8313
+pets,4,9803
+pets,5,9970
+pets,6,9021
+pets,7,9327
+pets,8,7960
+pets,9,7481
+produce,0,1160356
+produce,1,1091844
+produce,2,878518
+produce,3,729108
+produce,4,894795
+produce,5,919040
+produce,6,862946
+produce,7,965702
+produce,8,952236
+produce,9,1024746
+snacks,0,360764
+snacks,1,339665
+snacks,2,274383
+snacks,3,227424
+snacks,4,275743
+snacks,5,283960
+snacks,6,265276
+snacks,7,292961
+snacks,8,281827
+snacks,9,285547

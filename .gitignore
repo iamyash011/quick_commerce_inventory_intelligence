@@ -1,0 +1,28 @@
+# Data files (too large for GitHub)
+datasets/
+*.csv
+!csv_exports/*.csv
+
+# Power BI working files
+*.pbix
+*.pbit
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
